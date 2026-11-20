@@ -31,30 +31,34 @@
 ---
 
 ## 4. Schematics & Enclosure Plan
-* **PCB Volume Controller Schematic:**
-  ![Schematic](PCB_schemetics_page-0001.jpg)
-* **Case Design Drawing:**
-  ![Dimension Drawing](img/dimension_drawing.jpg)
+  **Juke box Schematic:**
+  ![Schematic](img/Juke_box_schemetics.jpg)
+   **PCB Volume Controller Schematic:**
+  ![Schematic](img/PCB_schemetics_page-0001.jpg)
+  **Case Design Drawing:**
+  ![Dimension Drawing](img/1_page-0001.jpg)
+  ![Dimension Drawing](img/2_page-0001.jpg)
+  ![Dimension Drawing](img/3_page-0001.jpg)
 
 ---
 
 ## 5. Bill of Materials (BOM)
 
 | Identifier | Component / Description | Rating / Specification | Datasheet / Source | Qty | Cost (THB) |
-| :--- | :--- | :--- | :--- | :---: | :---: |
-| **MCU** | ESP32 DevKit + Expansion Board | 3.3V Logic, 5V Input | `[Insert Link]` | 1 | - |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **MCU** | ESP32 DevKit + Expansion Board | 3.3V Logic, 5V Input | https://documentation.espressif.com/esp32_datasheet_en.pdf | 1 | - |
 | **PCB** | Custom Volume & Audio PCB | 2-Layer FR-4 | Custom Design | 1 | ฿355 |
-| **U1** | DFPlayer Mini (MP3-TF-16P) | 3.2V–5V, UART Audio Decoder | `[Insert Link]` | 1 | ฿26 |
-| **U2** | Audio Power Amplifier (MD8002A) | 3W Mono Class-AB Amplifier | `[Insert Link]` | 1 | ฿32 |
-| **RFID** | MFRC522 RFID Reader Module | 13.56 MHz, SPI Interface, 3.3V | `[Insert Link]` | 1 | - |
-| **OLED** | OLED Display Module | 0.96" / 1.3" I2C Display | `[Insert Link]` | 1 | - |
-| **M1** | Stepper Motor + ULN2003 Driver | 28BYJ-48, 5V DC, 4-Phase | `[Insert Link]` | 1 | ฿37 |
-| **J1** | Speaker | 8 $\Omega$, 3 W | `[Insert Link]` | 1 | ฿41 |
-| **R1–R5** | Resistors | 1kΩ, 10kΩ , 20kΩ | [Farnell Datasheet](https://www.farnell.com/datasheets/1504744.pdf) | 5 | - |
-| **RV1** | Potentiometer | 50kΩ | [Farnell Datasheet](https://www.farnell.com/datasheets/1504744.pdf) | 1 | - |
-| **C1–C4** | Decoupling / Coupling Capacitors | 100nF, 1µF | `[Insert Link]` | 4 | - |
-| **SW1** | Tactile Reset Switch | Momentary SPST Push Button | [Insert Link]` | 1 | - |
-| **Tag** | RFID Cards / Keyfobs | 13.56 MHz ISO/IEC 14443A | `[Insert Link]` | 1+ | ฿26 |
+| **U1** | DFPlayer Mini (MP3-TF-16P) | 3.2V–5V, UART Audio Decoder | https://www.electronicoscaldas.com/datasheet/DFR0299-DFPlayer-Mini-Manual.pdf | 1 | ฿26 |
+| **U2** | Audio Power Amplifier (MD8002A) | 3W Mono Class-AB Amplifier | https://www.sunrom.com/download/455.pdf | 1 | ฿32 |
+| **RFID** | MFRC522 RFID Reader Module | 13.56 MHz, SPI Interface, 3.3V | https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf | 1 | - |
+| **OLED** | OLED Display Module | 0.96" / 1.3" I2C Display | https://www.vishay.com/docs/37902/oled128o064dbpp3n00000.pdf | 1 | - |
+| **M1** | Stepper Motor + ULN2003 Driver | 28BYJ-48, 5V DC, 4-Phase | https://www.allnewstep.com/product/72/5v-4-phase-stepper-motor-driver-board-uln2003 | 1 | ฿37 |
+| **J1** | Speaker | 8 $\Omega$, 3 W | https://th.shp.ee/cofD9NfL | 1 | ฿41 |
+| **R1–R5** | Resistors | 1kΩ, 10kΩ , 20kΩ | - | 5 | - |
+| **RV1** | Potentiometer | 50kΩ | - | 1 | - |
+| **C1–C4** | Decoupling / Coupling Capacitors | 100nF, 1µF | - | 4 | - |
+| **SW1** | Tactile Reset Switch | Momentary SPST Push Button | https://www.microscale.net/products/tact-switch-8-8mm | 1 | - |
+| **Tag** | RFID Cards / Keyfobs | 13.56 MHz ISO/IEC 14443A | https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf | 1+ | ฿26 |
 
 ---
 
@@ -113,9 +117,9 @@
   3. Plug the USB-C power cable into the ESP32 expansion board.
   4. Wait for the OLED screen to display the **Ready / Idle** state, then tap a registered 13.56 MHz RFID card over the reader zone.
 * **Shutdown & Storage:**
-  1. Wait for playback to stop or press the reset button (`SW1`) to halt motor and audio output.
+  1. Wait for playback to stop or press the reset button (SW1) to halt motor and audio output.
   2. Unplug the USB-C power cable from the power source.
-  3. Allow onboard decoupling capacitors (`C1–C4`) to discharge for at least 10 seconds before opening the case or disconnecting any external leads.
+  3. Allow onboard decoupling capacitors (C1–C4) to discharge for at least 10 seconds before opening the case or disconnecting any external leads.
 
 ---
 
@@ -126,4 +130,4 @@
 ---
 
 ## 12. References
-* TechTalkies. (2025, April 12). *ESP32 RFID Jukebox*. https://techtalkies.in/2025/04/12/esp32-rfid-jukebox/?i=2
+* TechTalkies. *ESP32 RFID Jukebox*. https://techtalkies.in/2025/04/12/esp32-rfid-jukebox/?i=2
