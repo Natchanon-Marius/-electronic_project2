@@ -77,14 +77,12 @@
 ## 7. Construction Photographs
 * **Internal Wiring:**
   ![Wiring](img/wiring.jpg)
-* **Soldering and Assembly:**
-  ![Front Assembly](img/front.jpg)
-  ![Back Assembly](img/back.jpg)
-  ![Natchanon Work](img/Natchanon_work.jpg)
-  ![Team Assembly Work](img/Wuttiworakij_work.jpg)
 * **Finished Product:**
-  ![Labelling](img/labelling.jpg)
-  ![Finished Product](img/finished_product.jpg)
+  ![Finished Product](img/model1.jpg)
+  ![Finished Product](img/model2.jpg)
+  ![Finished Product](img/model_top.jpg)
+
+
 
 ---
 
